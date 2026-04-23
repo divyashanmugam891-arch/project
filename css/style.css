@@ -1,0 +1,44 @@
+body{
+    
+    margin:0;
+    padding:0;
+    background-image:url("../images/bg1.jpeg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    height:100vh;
+}
+
+
+/* Navbar */
+.navbar{
+    background:#000;
+}
+
+.navbar a{
+    color:white !important;
+    font-weight:bold;
+}
+
+/* Cards */
+.card{
+    margin:20px;
+    box-shadow:0 0 10px gray;
+}
+
+.card img{
+    height:180px;
+    object-fit:cover;
+}
+
+.center{
+    text-align:center;
+    margin-top:40px;
+}
+
+button{
+    background:orange;
+    border:none;
+    padding:8px 15px;
+    color:white;
+}
